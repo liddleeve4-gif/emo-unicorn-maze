@@ -1,0 +1,17 @@
+{
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fat dino right"
+    },
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAsAABEAAAAAuwsQEQEAAACwuxERAQAAAAD7ER8REREAAP8fEREREQAA/98RERERAADw3REREQAAAND93xERAAAAAP/dEREAAAAA0P8fEREAAAAA8BEREQAAAAD/ERERAAAAAP///w8AAAAA8P8ADwAAAAAAAP8PAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fat dino"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
